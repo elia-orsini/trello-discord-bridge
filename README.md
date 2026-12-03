@@ -1,12 +1,11 @@
 # Trello → Discord Bridge
 
 A small server that turns Trello card events into rich Discord webhook messages. It uses
-**native Trello webhooks**, so events arrive in seconds instead of the 5–20 minute polling
-delay of [TrellordConnector](https://github.com/IOxee/TrellordConnector). No polling, no
+**native Trello webhooks**, so events arrive in seconds. No polling, no
 background queue, no database.
 
 ```
-Trello board ──POST──> https://<your-host>/trello/webhook ──> Discord channel webhook
+Trello board --> POST --> https://<your-host>/trello/webhook --> Discord channel webhook
                          │
                          ├─ verify X-Trello-Webhook signature
                          ├─ keep only the configured action types
