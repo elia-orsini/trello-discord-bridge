@@ -1,0 +1,19 @@
+{
+  "name": "trello-discord-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Instant, signed Trello webhook -> Discord embed bridge",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "register": "node register-webhook.js",
+    "test": "node test-notify.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2"
+  }
+}
